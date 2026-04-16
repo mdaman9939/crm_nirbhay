@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npx --yes create-vite@latest temp-init --template react)",
+      "Bash(cp -r temp-init/* temp-init/.* .)",
+      "Bash(rm -rf temp-init)",
+      "Bash(npm install *)",
+      "Bash(npx vite *)",
+      "Bash(node -c server.js)",
+      "Bash(node -c controllers/authController.js)",
+      "Bash(node -c controllers/projectController.js)",
+      "Bash(node -c controllers/taskController.js)",
+      "Bash(node -c middleware/auth.js)",
+      "Bash(nslookup _mongodb._tcp.cluster0.5kgahgx.mongodb.net)",
+      "Bash(nslookup cluster0.5kgahgx.mongodb.net 8.8.8.8)",
+      "Bash(nslookup -type=SRV _mongodb._tcp.cluster0.5kgahgx.mongodb.net 8.8.8.8)"
+    ]
+  }
+}
